@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\repositories\\problemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\repositories\\problemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\repositories\\testrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\controllers\\problemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\controllers\\problemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\prj_problemmanagement.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\prj_problemmanagement.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\models\\problemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\models\\problemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|c:\\users\\admin\\documents\\proj_project\\proj_problemmanagement\\backend\\prj_problemmanagement\\infrastructure\\oracledbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D72AA432-B1F5-4999-BAC8-36FF5475C092}|prj_ProblemManagement\\prj_ProblemManagement.csproj|solutionrelative:prj_problemmanagement\\infrastructure\\oracledbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Repositories\\TestRepository.cs",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\Repositories\\TestRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Repositories\\TestRepository.cs",
+              "RelativeToolTip": "prj_ProblemManagement\\Repositories\\TestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:08:50.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\appsettings.json",
+              "RelativeToolTip": "prj_ProblemManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-08T10:02:34.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProblemController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Controllers\\ProblemController.cs",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\Controllers\\ProblemController.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Controllers\\ProblemController.cs",
+              "RelativeToolTip": "prj_ProblemManagement\\Controllers\\ProblemController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAywDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:01:30.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProblemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Repositories\\ProblemRepository.cs",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\Repositories\\ProblemRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Repositories\\ProblemRepository.cs",
+              "RelativeToolTip": "prj_ProblemManagement\\Repositories\\ProblemRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:57:38.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProblemDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Models\\ProblemDto.cs",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\Models\\ProblemDto.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Models\\ProblemDto.cs",
+              "RelativeToolTip": "prj_ProblemManagement\\Models\\ProblemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:48:25.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "prj_ProblemManagement",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\prj_ProblemManagement.csproj",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\prj_ProblemManagement.csproj",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\prj_ProblemManagement.csproj",
+              "RelativeToolTip": "prj_ProblemManagement\\prj_ProblemManagement.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T02:57:15.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Program.cs",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Program.cs",
+              "RelativeToolTip": "prj_ProblemManagement\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:00:27.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OracleDbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Infrastructure\\OracleDbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "prj_ProblemManagement\\Infrastructure\\OracleDbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\admin\\Documents\\proj_Project\\proj_ProblemManagement\\backend\\prj_ProblemManagement\\Infrastructure\\OracleDbConnectionFactory.cs",
+              "RelativeToolTip": "prj_ProblemManagement\\Infrastructure\\OracleDbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:05:57.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

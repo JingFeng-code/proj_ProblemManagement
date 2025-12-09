@@ -1,0 +1,63 @@
+# ----------------------------------------
+# 1. 通用忽略規則 (General Global Ignored Files)
+# ----------------------------------------
+
+.DS_Store          # Mac OS 產生的檔案
+*.log              # 忽略所有 log 檔案
+npm-debug.log* # Node.js 除錯日誌
+yarn-debug.log* # Yarn 除錯日誌
+yarn-error.log*
+.vscode/           # 忽略 VS Code 工作區設定 (如果不想共享)
+
+# ----------------------------------------
+# 2. 專案級別忽略 (Project-Specific Ignored Files)
+# ----------------------------------------
+
+# 完整忽略 SQL 資料夾，因為它只包含不需要版本控制的語法
+/SQL/
+
+# ----------------------------------------
+# 3. 前端 - Vue / Node.js 忽略規則 (位於 ./frontend/)
+# ----------------------------------------
+
+# 專案依賴
+/frontend/node_modules
+
+# Vue/Vite/Webpack 等工具的建置輸出目錄 (通常是 dist 或 build)
+/frontend/dist
+/frontend/build
+/frontend/temp
+
+# 環境變數檔案
+/frontend/.env
+/frontend/.env.*local
+
+# 特定框架/工具的快取或私有資料夾 (例如 Vite, Next.js)
+/frontend/.vite
+/frontend/.next
+
+# ----------------------------------------
+# 4. 後端 - ASP.NET / C# 忽略規則 (位於 ./backend/)
+# ----------------------------------------
+
+# 建置/編譯輸出目錄
+/backend/bin/
+/backend/obj/
+
+# NuGet 套件相關
+/backend/.vs/             # Visual Studio 快取/配置
+/backend/packages/        # NuGet 套件資料夾 (如果使用舊版格式)
+
+# 偵錯和臨時檔案
+*.user
+*.suo
+*.pdb
+*.pid
+*.ide
+/backend/TestResults/
+
+# ASP.NET Core 特定的環境檔案
+/backend/appsettings.*.json    # 除非特定環境設定需要版本控制
+
+# Docker 相關 (如果使用 Docker)
+/backend/docker-compose.vs.debug.yml
